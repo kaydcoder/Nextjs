@@ -1,7 +1,7 @@
 import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
-  image: {
+  images: {
     remotePatterns: [
       {
         protocol: 'https',
@@ -11,17 +11,6 @@ const nextConfig: NextConfig = {
         search: '',
       },
     ],
-  },
-  images: {
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'unsplash.com',
-        port: '',
-        pathname: '/photos/**',
-        search: '',
-      }
-    ]
   }
 };
 

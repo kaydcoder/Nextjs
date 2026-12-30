@@ -1,4 +1,5 @@
 import {inter} from '@/app/ui/fonts';
+import '@/app/ui/global.css'
 /*import '@/app/ui/global.css';*/
 /*import {Monospace} from 'next/font/google';
 const monospace = Monospace({
